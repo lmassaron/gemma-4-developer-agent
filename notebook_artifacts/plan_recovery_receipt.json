@@ -1,0 +1,18 @@
+{
+  "source_url": "https://www.kaggle.com/code/denpugovkin/gemma-4-same-check-before-and-after/output?scriptVersionId=358921141&select=issue_validation_plan.json",
+  "source_kaggle_version_id": 358921141,
+  "observed_date_moscow": "2026-11-12",
+  "method": "transcribed complete rendered original JSON; browser opened JSON inline; raw download bytes not recovered",
+  "upstream_file_bytes_shown": 619,
+  "recovered_json_bytes": 619,
+  "recovered_json_sha256": "d2373031828769005a1a038153e909f8480135e3a3f98b06416554b995ada853",
+  "upstream_byte_sha256_verified": false,
+  "ordered_id_count": 16,
+  "smoke_id_count": 4,
+  "fold_version": "repo_holdout_v1",
+  "plan_version": "rich_first_sixteen_ids_v1",
+  "data_sha256": "532229b84e079383ad6a67893492c6ee2942e7287b269fa65319cf08876e236d",
+  "canonical_csv_sha256": "076fac5f648fa683423a4a09925784b68590625b9de1a29ae5a9dd26663872de",
+  "new_split_generated": false,
+  "raw_ids_committed": false
+}

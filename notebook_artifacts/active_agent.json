@@ -1,0 +1,8 @@
+{
+  "experiment": "exp022",
+  "role": "NEW_CANDIDATE",
+  "parent_sha256": "e3bd5f427b458fe44b9e04096e38ca155cee8c6b9ce4b8ee9624809cbf200124",
+  "parent_public_lb": 0.22,
+  "best_archive": "best/score_022_submission.zip",
+  "submission_sha256": "4b50f853b1836ded7c7f48fe83766bf1da0f1727fb9c92f98a484f4a0aca59cc"
+}

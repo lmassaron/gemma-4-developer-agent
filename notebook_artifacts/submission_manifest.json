@@ -1,0 +1,13 @@
+{
+  "experiment": "exp022",
+  "sha256": "4b50f853b1836ded7c7f48fe83766bf1da0f1727fb9c92f98a484f4a0aca59cc",
+  "members": {
+    "LICENSE.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "NOTICE.txt": "08c8939cda00cd22a2ecc198698b759e5c1e3b39430a91cef46583ebce6f02e6",
+    "agent.yaml": "6228a089d470f93bceba5de9ffbaaced3b85de90e722da371a5b7cd569b52d91",
+    "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "eval_config.yaml": "48b759335962c9b180ed2b09e49e5ff1f2b4cfa4250f36a9afc8a8ff6f1f33f0",
+    "prompts/system.md": "d30f745cc36c3e8c6beba722a01f04e49a4d73c3571b052f5895540a15cf44db"
+  },
+  "source_sha256": "586208e9e15e3caa758dad86c3a3af2fb8e52fd4ce0a49ef916c76f0c5d595ab"
+}

@@ -39,4 +39,6 @@ data/
 !state_of_the_art/benchmarks_data/*.log
 checkpoint-*/
 adapters/**/checkpoint-*/
+models/lora_*/
+!notebook_artifacts/**/*.zip
 logs/
